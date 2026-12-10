@@ -17,10 +17,10 @@ gem "middleman-sprockets"
 
 # gem 'middleman-autoprefixer'
 # For faster file watcher updates on Windows:
-gem 'wdm', '~> 0.1.1', platforms: [:mswin, :mingw]
+gem 'wdm', '~> 0.2', platforms: [:windows]
 
 # Windows does not come with time zone data
-gem 'tzinfo-data', platforms: [:mswin, :mingw, :jruby]
+gem 'tzinfo-data', platforms: [:windows, :jruby]
 
 
 # Bootstrap v4-dev
